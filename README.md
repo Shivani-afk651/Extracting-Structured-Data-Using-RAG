@@ -35,9 +35,4 @@ An intelligent document workspace built with **Python**, **Streamlit**, and the 
 
 ---
 
-## 🚀 Getting Started
 
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/your-username/pdf-ai-studio.git](https://github.com/your-username/pdf-ai-studio.git)
-cd pdf-ai-studio
